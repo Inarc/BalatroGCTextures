@@ -1,0 +1,12 @@
+{
+    "name": "Guilty Crown Textures",
+    "id": "GuiltyCrownTextures",
+    "prefix": "gc",
+    "version": "1.0",
+    "badge_colour": "666666",
+    "dependencies": ["malverk (>=1.1.4~)"],
+    "main_file": "main.lua",
+    "description": "Retextures some jokers to characters from Guilty Crown",
+    "author": ["Inarc"],
+    "website_url": "N/A"
+}
